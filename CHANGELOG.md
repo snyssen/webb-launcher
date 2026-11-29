@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.0.14](https://github.com/snyssen/webb-launcher/compare/v3.0.13...v3.0.14) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** ensure renovate can update lockfile ([6e7a700](https://github.com/snyssen/webb-launcher/commit/6e7a70093739948f9d90dcfc82f3a4639d039d16))
+* **deps:** update all non-major dependencies ([#537](https://github.com/snyssen/webb-launcher/issues/537)) ([289a53e](https://github.com/snyssen/webb-launcher/commit/289a53e246f090d43cab396806bb093443085664))
+* **deps:** update all non-major dependencies ([#539](https://github.com/snyssen/webb-launcher/issues/539)) ([571c58e](https://github.com/snyssen/webb-launcher/commit/571c58ef5e99aee057e66e4cfbc33f8b40dbe40a))
+* **deps:** update dependency astro to v7.4.7 [security] ([#541](https://github.com/snyssen/webb-launcher/issues/541)) ([4d29d06](https://github.com/snyssen/webb-launcher/commit/4d29d066535eb1b5864405720987ff4238c3800a))
+
 ## [3.0.13](https://github.com/snyssen/webb-launcher/compare/v3.0.12...v3.0.13) (2026-10-28)
 
 

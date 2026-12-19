@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.16](https://github.com/snyssen/webb-launcher/compare/v3.0.15...v3.0.16) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#545](https://github.com/snyssen/webb-launcher/issues/545)) ([d4f85f9](https://github.com/snyssen/webb-launcher/commit/d4f85f9282454f540d85f9a36a9454e6fa92ecf5))
+
 ## [3.0.15](https://github.com/snyssen/webb-launcher/compare/v3.0.14...v3.0.15) (2026-12-11)
 
 
